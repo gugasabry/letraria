@@ -1,0 +1,4335 @@
+{
+  "words": [
+    {
+      "id": "bola",
+      "word": "bola",
+      "upper": "BOLA",
+      "lower": "bola",
+      "syllables": [
+        "bo",
+        "la"
+      ],
+      "initial": "B",
+      "phoneme": "b",
+      "rhyme": "OLA",
+      "icon": "bola",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A bola rola no campo.",
+      "spoken": "bola"
+    },
+    {
+      "id": "casa",
+      "word": "casa",
+      "upper": "CASA",
+      "lower": "casa",
+      "syllables": [
+        "ca",
+        "sa"
+      ],
+      "initial": "C",
+      "phoneme": "k",
+      "rhyme": "ASA",
+      "icon": "casa",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A casa tem uma porta.",
+      "spoken": "casa"
+    },
+    {
+      "id": "pato",
+      "word": "pato",
+      "upper": "PATO",
+      "lower": "pato",
+      "syllables": [
+        "pa",
+        "to"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "ATO",
+      "icon": "pato",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O pato nada no rio.",
+      "spoken": "pato"
+    },
+    {
+      "id": "gato",
+      "word": "gato",
+      "upper": "GATO",
+      "lower": "gato",
+      "syllables": [
+        "ga",
+        "to"
+      ],
+      "initial": "G",
+      "phoneme": "g",
+      "rhyme": "ATO",
+      "icon": "gato",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O gato bebe leite.",
+      "spoken": "gato"
+    },
+    {
+      "id": "mala",
+      "word": "mala",
+      "upper": "MALA",
+      "lower": "mala",
+      "syllables": [
+        "ma",
+        "la"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "ALA",
+      "icon": "mala",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A mala está na porta.",
+      "spoken": "mala"
+    },
+    {
+      "id": "faca",
+      "word": "faca",
+      "upper": "FACA",
+      "lower": "faca",
+      "syllables": [
+        "fa",
+        "ca"
+      ],
+      "initial": "F",
+      "phoneme": "f",
+      "rhyme": "ACA",
+      "icon": "faca",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A faca fica na mesa.",
+      "spoken": "faca"
+    },
+    {
+      "id": "dado",
+      "word": "dado",
+      "upper": "DADO",
+      "lower": "dado",
+      "syllables": [
+        "da",
+        "do"
+      ],
+      "initial": "D",
+      "phoneme": "d",
+      "rhyme": "ADO",
+      "icon": "dado",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O dado cai no chão.",
+      "spoken": "dado"
+    },
+    {
+      "id": "sapo",
+      "word": "sapo",
+      "upper": "SAPO",
+      "lower": "sapo",
+      "syllables": [
+        "sa",
+        "po"
+      ],
+      "initial": "S",
+      "phoneme": "s",
+      "rhyme": "APO",
+      "icon": "sapo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O sapo pula na lagoa.",
+      "spoken": "sapo"
+    },
+    {
+      "id": "vaca",
+      "word": "vaca",
+      "upper": "VACA",
+      "lower": "vaca",
+      "syllables": [
+        "va",
+        "ca"
+      ],
+      "initial": "V",
+      "phoneme": "v",
+      "rhyme": "ACA",
+      "icon": "vaca",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A vaca bebe água.",
+      "spoken": "vaca"
+    },
+    {
+      "id": "bolo",
+      "word": "bolo",
+      "upper": "BOLO",
+      "lower": "bolo",
+      "syllables": [
+        "bo",
+        "lo"
+      ],
+      "initial": "B",
+      "phoneme": "b",
+      "rhyme": "OLO",
+      "icon": "bolo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O menino come bolo.",
+      "spoken": "bolo"
+    },
+    {
+      "id": "lata",
+      "word": "lata",
+      "upper": "LATA",
+      "lower": "lata",
+      "syllables": [
+        "la",
+        "ta"
+      ],
+      "initial": "L",
+      "phoneme": "l",
+      "rhyme": "ATA",
+      "icon": "lata",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A lata está fechada.",
+      "spoken": "lata"
+    },
+    {
+      "id": "mapa",
+      "word": "mapa",
+      "upper": "MAPA",
+      "lower": "mapa",
+      "syllables": [
+        "ma",
+        "pa"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "APA",
+      "icon": "mapa",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O mapa mostra o vale.",
+      "spoken": "mapa"
+    },
+    {
+      "id": "pipa",
+      "word": "pipa",
+      "upper": "PIPA",
+      "lower": "pipa",
+      "syllables": [
+        "pi",
+        "pa"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "IPA",
+      "icon": "pipa",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A pipa sobe no céu.",
+      "spoken": "pipa"
+    },
+    {
+      "id": "dedo",
+      "word": "dedo",
+      "upper": "DEDO",
+      "lower": "dedo",
+      "syllables": [
+        "de",
+        "do"
+      ],
+      "initial": "D",
+      "phoneme": "d",
+      "rhyme": "EDO",
+      "icon": "dedo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O dedo aponta a letra.",
+      "spoken": "dedo"
+    },
+    {
+      "id": "foca",
+      "word": "foca",
+      "upper": "FOCA",
+      "lower": "foca",
+      "syllables": [
+        "fo",
+        "ca"
+      ],
+      "initial": "F",
+      "phoneme": "f",
+      "rhyme": "OCA",
+      "icon": "foca",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A foca nada no mar.",
+      "spoken": "foca"
+    },
+    {
+      "id": "lupa",
+      "word": "lupa",
+      "upper": "LUPA",
+      "lower": "lupa",
+      "syllables": [
+        "lu",
+        "pa"
+      ],
+      "initial": "L",
+      "phoneme": "l",
+      "rhyme": "UPA",
+      "icon": "lupa",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A lupa aumenta o desenho.",
+      "spoken": "lupa"
+    },
+    {
+      "id": "mesa",
+      "word": "mesa",
+      "upper": "MESA",
+      "lower": "mesa",
+      "syllables": [
+        "me",
+        "sa"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "ESA",
+      "icon": "mesa",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O livro está na mesa.",
+      "spoken": "mesa"
+    },
+    {
+      "id": "vela",
+      "word": "vela",
+      "upper": "VELA",
+      "lower": "vela",
+      "syllables": [
+        "ve",
+        "la"
+      ],
+      "initial": "V",
+      "phoneme": "v",
+      "rhyme": "ELA",
+      "icon": "vela",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A vela ilumina a mesa.",
+      "spoken": "vela"
+    },
+    {
+      "id": "nota",
+      "word": "nota",
+      "upper": "NOTA",
+      "lower": "nota",
+      "syllables": [
+        "no",
+        "ta"
+      ],
+      "initial": "N",
+      "phoneme": "n",
+      "rhyme": "OTA",
+      "icon": "nota",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A nota está no caderno.",
+      "spoken": "nota"
+    },
+    {
+      "id": "roda",
+      "word": "roda",
+      "upper": "RODA",
+      "lower": "roda",
+      "syllables": [
+        "ro",
+        "da"
+      ],
+      "initial": "R",
+      "phoneme": "r",
+      "rhyme": "ODA",
+      "icon": "roda",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A roda gira devagar.",
+      "spoken": "roda"
+    },
+    {
+      "id": "suco",
+      "word": "suco",
+      "upper": "SUCO",
+      "lower": "suco",
+      "syllables": [
+        "su",
+        "co"
+      ],
+      "initial": "S",
+      "phoneme": "s",
+      "rhyme": "UCO",
+      "icon": "suco",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O suco está no copo.",
+      "spoken": "suco"
+    },
+    {
+      "id": "tatu",
+      "word": "tatu",
+      "upper": "TATU",
+      "lower": "tatu",
+      "syllables": [
+        "ta",
+        "tu"
+      ],
+      "initial": "T",
+      "phoneme": "t",
+      "rhyme": "ATU",
+      "icon": "tatu",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O tatu caminha na terra.",
+      "spoken": "tatu"
+    },
+    {
+      "id": "bico",
+      "word": "bico",
+      "upper": "BICO",
+      "lower": "bico",
+      "syllables": [
+        "bi",
+        "co"
+      ],
+      "initial": "B",
+      "phoneme": "b",
+      "rhyme": "ICO",
+      "icon": "bico",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O bico do pato é largo.",
+      "spoken": "bico"
+    },
+    {
+      "id": "cubo",
+      "word": "cubo",
+      "upper": "CUBO",
+      "lower": "cubo",
+      "syllables": [
+        "cu",
+        "bo"
+      ],
+      "initial": "C",
+      "phoneme": "k",
+      "rhyme": "UBO",
+      "icon": "cubo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O cubo tem seis faces.",
+      "spoken": "cubo"
+    },
+    {
+      "id": "fita",
+      "word": "fita",
+      "upper": "FITA",
+      "lower": "fita",
+      "syllables": [
+        "fi",
+        "ta"
+      ],
+      "initial": "F",
+      "phoneme": "f",
+      "rhyme": "ITA",
+      "icon": "fita",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A fita amarra o presente.",
+      "spoken": "fita"
+    },
+    {
+      "id": "luva",
+      "word": "luva",
+      "upper": "LUVA",
+      "lower": "luva",
+      "syllables": [
+        "lu",
+        "va"
+      ],
+      "initial": "L",
+      "phoneme": "l",
+      "rhyme": "UVA",
+      "icon": "luva",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A luva aquece a mão.",
+      "spoken": "luva"
+    },
+    {
+      "id": "pena",
+      "word": "pena",
+      "upper": "PENA",
+      "lower": "pena",
+      "syllables": [
+        "pe",
+        "na"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "ENA",
+      "icon": "pena",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A pena cai devagar.",
+      "spoken": "pena"
+    },
+    {
+      "id": "selo",
+      "word": "selo",
+      "upper": "SELO",
+      "lower": "selo",
+      "syllables": [
+        "se",
+        "lo"
+      ],
+      "initial": "S",
+      "phoneme": "s",
+      "rhyme": "ELO",
+      "icon": "selo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O selo cola na carta.",
+      "spoken": "selo"
+    },
+    {
+      "id": "tela",
+      "word": "tela",
+      "upper": "TELA",
+      "lower": "tela",
+      "syllables": [
+        "te",
+        "la"
+      ],
+      "initial": "T",
+      "phoneme": "t",
+      "rhyme": "ELA",
+      "icon": "tela",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A tela mostra o desenho.",
+      "spoken": "tela"
+    },
+    {
+      "id": "vila",
+      "word": "vila",
+      "upper": "VILA",
+      "lower": "vila",
+      "syllables": [
+        "vi",
+        "la"
+      ],
+      "initial": "V",
+      "phoneme": "v",
+      "rhyme": "ILA",
+      "icon": "vila",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A vila fica no vale.",
+      "spoken": "vila"
+    },
+    {
+      "id": "copo",
+      "word": "copo",
+      "upper": "COPO",
+      "lower": "copo",
+      "syllables": [
+        "co",
+        "po"
+      ],
+      "initial": "C",
+      "phoneme": "k",
+      "rhyme": "OPO",
+      "icon": "copo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O copo tem suco.",
+      "spoken": "copo"
+    },
+    {
+      "id": "galo",
+      "word": "galo",
+      "upper": "GALO",
+      "lower": "galo",
+      "syllables": [
+        "ga",
+        "lo"
+      ],
+      "initial": "G",
+      "phoneme": "g",
+      "rhyme": "ALO",
+      "icon": "galo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O galo canta de manhã.",
+      "spoken": "galo"
+    },
+    {
+      "id": "lobo",
+      "word": "lobo",
+      "upper": "LOBO",
+      "lower": "lobo",
+      "syllables": [
+        "lo",
+        "bo"
+      ],
+      "initial": "L",
+      "phoneme": "l",
+      "rhyme": "OBO",
+      "icon": "lobo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O lobo caminha na neve.",
+      "spoken": "lobo"
+    },
+    {
+      "id": "muro",
+      "word": "muro",
+      "upper": "MURO",
+      "lower": "muro",
+      "syllables": [
+        "mu",
+        "ro"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "URO",
+      "icon": "muro",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O muro cerca o jardim.",
+      "spoken": "muro"
+    },
+    {
+      "id": "pera",
+      "word": "pera",
+      "upper": "PERA",
+      "lower": "pera",
+      "syllables": [
+        "pe",
+        "ra"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "ERA",
+      "icon": "pera",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A pera está madura.",
+      "spoken": "pera"
+    },
+    {
+      "id": "rede",
+      "word": "rede",
+      "upper": "REDE",
+      "lower": "rede",
+      "syllables": [
+        "re",
+        "de"
+      ],
+      "initial": "R",
+      "phoneme": "r",
+      "rhyme": "EDE",
+      "icon": "rede",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A rede fica na varanda.",
+      "spoken": "rede"
+    },
+    {
+      "id": "soco",
+      "word": "soco",
+      "upper": "SOCO",
+      "lower": "soco",
+      "syllables": [
+        "so",
+        "co"
+      ],
+      "initial": "S",
+      "phoneme": "s",
+      "rhyme": "OCO",
+      "icon": "soco",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O soco não entra na brincadeira.",
+      "spoken": "soco"
+    },
+    {
+      "id": "bota",
+      "word": "bota",
+      "upper": "BOTA",
+      "lower": "bota",
+      "syllables": [
+        "bo",
+        "ta"
+      ],
+      "initial": "B",
+      "phoneme": "b",
+      "rhyme": "OTA",
+      "icon": "bota",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A bota protege o pé.",
+      "spoken": "bota"
+    },
+    {
+      "id": "gelo",
+      "word": "gelo",
+      "upper": "GELO",
+      "lower": "gelo",
+      "syllables": [
+        "ge",
+        "lo"
+      ],
+      "initial": "G",
+      "phoneme": "j",
+      "rhyme": "ELO",
+      "icon": "gelo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O gelo esfria o suco.",
+      "spoken": "gelo"
+    },
+    {
+      "id": "ralo",
+      "word": "ralo",
+      "upper": "RALO",
+      "lower": "ralo",
+      "syllables": [
+        "ra",
+        "lo"
+      ],
+      "initial": "R",
+      "phoneme": "r",
+      "rhyme": "ALO",
+      "icon": "ralo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A água desce pelo ralo.",
+      "spoken": "ralo"
+    },
+    {
+      "id": "sala",
+      "word": "sala",
+      "upper": "SALA",
+      "lower": "sala",
+      "syllables": [
+        "sa",
+        "la"
+      ],
+      "initial": "S",
+      "phoneme": "s",
+      "rhyme": "ALA",
+      "icon": "sala",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A sala está quieta.",
+      "spoken": "sala"
+    },
+    {
+      "id": "medo",
+      "word": "medo",
+      "upper": "MEDO",
+      "lower": "medo",
+      "syllables": [
+        "me",
+        "do"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "EDO",
+      "icon": "medo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O medo passa com calma.",
+      "spoken": "medo"
+    },
+    {
+      "id": "papo",
+      "word": "papo",
+      "upper": "PAPO",
+      "lower": "papo",
+      "syllables": [
+        "pa",
+        "po"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "APO",
+      "icon": "papo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O papo do sapo infla.",
+      "spoken": "papo"
+    },
+    {
+      "id": "topo",
+      "word": "topo",
+      "upper": "TOPO",
+      "lower": "topo",
+      "syllables": [
+        "to",
+        "po"
+      ],
+      "initial": "T",
+      "phoneme": "t",
+      "rhyme": "OPO",
+      "icon": "topo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O topo da colina é alto.",
+      "spoken": "topo"
+    },
+    {
+      "id": "cena",
+      "word": "cena",
+      "upper": "CENA",
+      "lower": "cena",
+      "syllables": [
+        "ce",
+        "na"
+      ],
+      "initial": "C",
+      "phoneme": "s",
+      "rhyme": "ENA",
+      "icon": "cena",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A cena acontece na feira.",
+      "spoken": "cena"
+    },
+    {
+      "id": "cola",
+      "word": "cola",
+      "upper": "COLA",
+      "lower": "cola",
+      "syllables": [
+        "co",
+        "la"
+      ],
+      "initial": "C",
+      "phoneme": "k",
+      "rhyme": "OLA",
+      "icon": "cola",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A cola gruda o papel.",
+      "spoken": "cola"
+    },
+    {
+      "id": "solo",
+      "word": "solo",
+      "upper": "SOLO",
+      "lower": "solo",
+      "syllables": [
+        "so",
+        "lo"
+      ],
+      "initial": "S",
+      "phoneme": "s",
+      "rhyme": "OLO",
+      "icon": "solo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O solo do vale é macio.",
+      "spoken": "solo"
+    },
+    {
+      "id": "uva",
+      "word": "uva",
+      "upper": "UVA",
+      "lower": "uva",
+      "syllables": [
+        "u",
+        "va"
+      ],
+      "initial": "U",
+      "phoneme": "u",
+      "rhyme": "UVA",
+      "icon": "uva",
+      "level": 1,
+      "skills": [
+        "vogais",
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A uva está doce.",
+      "spoken": "uva"
+    },
+    {
+      "id": "asa",
+      "word": "asa",
+      "upper": "ASA",
+      "lower": "asa",
+      "syllables": [
+        "a",
+        "sa"
+      ],
+      "initial": "A",
+      "phoneme": "a",
+      "rhyme": "ASA",
+      "icon": "asa",
+      "level": 1,
+      "skills": [
+        "vogais",
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "A asa do pássaro se abre.",
+      "spoken": "asa"
+    },
+    {
+      "id": "pata",
+      "word": "pata",
+      "upper": "PATA",
+      "lower": "pata",
+      "syllables": [
+        "pa",
+        "ta"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "ATA",
+      "icon": "pata",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A pata do pato é laranja.",
+      "spoken": "pata"
+    },
+    {
+      "id": "pico",
+      "word": "pico",
+      "upper": "PICO",
+      "lower": "pico",
+      "syllables": [
+        "pi",
+        "co"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "ICO",
+      "icon": "pico",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O pico da montanha é alto.",
+      "spoken": "pico"
+    },
+    {
+      "id": "cera",
+      "word": "cera",
+      "upper": "CERA",
+      "lower": "cera",
+      "syllables": [
+        "ce",
+        "ra"
+      ],
+      "initial": "C",
+      "phoneme": "s",
+      "rhyme": "ERA",
+      "icon": "cera",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A cera da vela é macia.",
+      "spoken": "cera"
+    },
+    {
+      "id": "sede",
+      "word": "sede",
+      "upper": "SEDE",
+      "lower": "sede",
+      "syllables": [
+        "se",
+        "de"
+      ],
+      "initial": "S",
+      "phoneme": "s",
+      "rhyme": "EDE",
+      "icon": "sede",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A sede passa com água.",
+      "spoken": "sede"
+    },
+    {
+      "id": "tampa",
+      "word": "tampa",
+      "upper": "TAMPA",
+      "lower": "tampa",
+      "syllables": [
+        "tam",
+        "pa"
+      ],
+      "initial": "T",
+      "phoneme": "t",
+      "rhyme": "AMPA",
+      "icon": "tampa",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "A tampa fecha a caixa.",
+      "spoken": "tampa"
+    },
+    {
+      "id": "macaco",
+      "word": "macaco",
+      "upper": "MACACO",
+      "lower": "macaco",
+      "syllables": [
+        "ma",
+        "ca",
+        "co"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "ACO",
+      "icon": "macaco",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O macaco come banana.",
+      "spoken": "macaco"
+    },
+    {
+      "id": "cavalo",
+      "word": "cavalo",
+      "upper": "CAVALO",
+      "lower": "cavalo",
+      "syllables": [
+        "ca",
+        "va",
+        "lo"
+      ],
+      "initial": "C",
+      "phoneme": "k",
+      "rhyme": "ALO",
+      "icon": "cavalo",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O cavalo corre no campo.",
+      "spoken": "cavalo"
+    },
+    {
+      "id": "janela",
+      "word": "janela",
+      "upper": "JANELA",
+      "lower": "janela",
+      "syllables": [
+        "ja",
+        "ne",
+        "la"
+      ],
+      "initial": "J",
+      "phoneme": "j",
+      "rhyme": "ELA",
+      "icon": "janela",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A janela está aberta.",
+      "spoken": "janela"
+    },
+    {
+      "id": "panela",
+      "word": "panela",
+      "upper": "PANELA",
+      "lower": "panela",
+      "syllables": [
+        "pa",
+        "ne",
+        "la"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "ELA",
+      "icon": "panela",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A panela está no fogão.",
+      "spoken": "panela"
+    },
+    {
+      "id": "pipoca",
+      "word": "pipoca",
+      "upper": "PIPOCA",
+      "lower": "pipoca",
+      "syllables": [
+        "pi",
+        "po",
+        "ca"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "OCA",
+      "icon": "pipoca",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A pipoca está quente.",
+      "spoken": "pipoca"
+    },
+    {
+      "id": "boneca",
+      "word": "boneca",
+      "upper": "BONECA",
+      "lower": "boneca",
+      "syllables": [
+        "bo",
+        "ne",
+        "ca"
+      ],
+      "initial": "B",
+      "phoneme": "b",
+      "rhyme": "ECA",
+      "icon": "boneca",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A boneca senta na cadeira.",
+      "spoken": "boneca"
+    },
+    {
+      "id": "tomate",
+      "word": "tomate",
+      "upper": "TOMATE",
+      "lower": "tomate",
+      "syllables": [
+        "to",
+        "ma",
+        "te"
+      ],
+      "initial": "T",
+      "phoneme": "t",
+      "rhyme": "ATE",
+      "icon": "tomate",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O tomate é vermelho.",
+      "spoken": "tomate"
+    },
+    {
+      "id": "banana",
+      "word": "banana",
+      "upper": "BANANA",
+      "lower": "banana",
+      "syllables": [
+        "ba",
+        "na",
+        "na"
+      ],
+      "initial": "B",
+      "phoneme": "b",
+      "rhyme": "ANA",
+      "icon": "banana",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A banana está madura.",
+      "spoken": "banana"
+    },
+    {
+      "id": "menino",
+      "word": "menino",
+      "upper": "MENINO",
+      "lower": "menino",
+      "syllables": [
+        "me",
+        "ni",
+        "no"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "INO",
+      "icon": "menino",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O menino lê um livro.",
+      "spoken": "menino"
+    },
+    {
+      "id": "menina",
+      "word": "menina",
+      "upper": "MENINA",
+      "lower": "menina",
+      "syllables": [
+        "me",
+        "ni",
+        "na"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "INA",
+      "icon": "menina",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A menina lê um livro.",
+      "spoken": "menina"
+    },
+    {
+      "id": "sapato",
+      "word": "sapato",
+      "upper": "SAPATO",
+      "lower": "sapato",
+      "syllables": [
+        "sa",
+        "pa",
+        "to"
+      ],
+      "initial": "S",
+      "phoneme": "s",
+      "rhyme": "ATO",
+      "icon": "sapato",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O sapato está no chão.",
+      "spoken": "sapato"
+    },
+    {
+      "id": "abelha",
+      "word": "abelha",
+      "upper": "ABELHA",
+      "lower": "abelha",
+      "syllables": [
+        "a",
+        "be",
+        "lha"
+      ],
+      "initial": "A",
+      "phoneme": "a",
+      "rhyme": "ELHA",
+      "icon": "abelha",
+      "level": 2,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "A abelha faz mel.",
+      "spoken": "abelha"
+    },
+    {
+      "id": "avião",
+      "word": "avião",
+      "upper": "AVIÃO",
+      "lower": "avião",
+      "syllables": [
+        "a",
+        "vi",
+        "ão"
+      ],
+      "initial": "A",
+      "phoneme": "a",
+      "rhyme": "IAO",
+      "icon": "avião",
+      "level": 2,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "O avião voa alto.",
+      "spoken": "avião"
+    },
+    {
+      "id": "anel",
+      "word": "anel",
+      "upper": "ANEL",
+      "lower": "anel",
+      "syllables": [
+        "a",
+        "nel"
+      ],
+      "initial": "A",
+      "phoneme": "a",
+      "rhyme": "EL",
+      "icon": "anel",
+      "level": 2,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "O anel brilha na mão.",
+      "spoken": "anel"
+    },
+    {
+      "id": "árvore",
+      "word": "árvore",
+      "upper": "ÁRVORE",
+      "lower": "árvore",
+      "syllables": [
+        "ár",
+        "vo",
+        "re"
+      ],
+      "initial": "Á",
+      "phoneme": "a",
+      "rhyme": "ORE",
+      "icon": "árvore",
+      "level": 2,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "A árvore dá sombra.",
+      "spoken": "árvore"
+    },
+    {
+      "id": "abacaxi",
+      "word": "abacaxi",
+      "upper": "ABACAXI",
+      "lower": "abacaxi",
+      "syllables": [
+        "a",
+        "ba",
+        "ca",
+        "xi"
+      ],
+      "initial": "A",
+      "phoneme": "a",
+      "rhyme": "AXI",
+      "icon": "abacaxi",
+      "level": 3,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "O abacaxi é doce.",
+      "spoken": "abacaxi"
+    },
+    {
+      "id": "elefante",
+      "word": "elefante",
+      "upper": "ELEFANTE",
+      "lower": "elefante",
+      "syllables": [
+        "e",
+        "le",
+        "fan",
+        "te"
+      ],
+      "initial": "E",
+      "phoneme": "e",
+      "rhyme": "ANTE",
+      "icon": "elefante",
+      "level": 3,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "O elefante bebe água.",
+      "spoken": "elefante"
+    },
+    {
+      "id": "estrela",
+      "word": "estrela",
+      "upper": "ESTRELA",
+      "lower": "estrela",
+      "syllables": [
+        "es",
+        "tre",
+        "la"
+      ],
+      "initial": "E",
+      "phoneme": "e",
+      "rhyme": "ELA",
+      "icon": "estrela",
+      "level": 3,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "A estrela brilha no céu.",
+      "spoken": "estrela"
+    },
+    {
+      "id": "escada",
+      "word": "escada",
+      "upper": "ESCADA",
+      "lower": "escada",
+      "syllables": [
+        "es",
+        "ca",
+        "da"
+      ],
+      "initial": "E",
+      "phoneme": "e",
+      "rhyme": "ADA",
+      "icon": "escada",
+      "level": 2,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "A escada sobe à ponte.",
+      "spoken": "escada"
+    },
+    {
+      "id": "espelho",
+      "word": "espelho",
+      "upper": "ESPELHO",
+      "lower": "espelho",
+      "syllables": [
+        "es",
+        "pe",
+        "lho"
+      ],
+      "initial": "E",
+      "phoneme": "e",
+      "rhyme": "ELHO",
+      "icon": "espelho",
+      "level": 3,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "O espelho mostra o rosto.",
+      "spoken": "espelho"
+    },
+    {
+      "id": "escola",
+      "word": "escola",
+      "upper": "ESCOLA",
+      "lower": "escola",
+      "syllables": [
+        "es",
+        "co",
+        "la"
+      ],
+      "initial": "E",
+      "phoneme": "e",
+      "rhyme": "OLA",
+      "icon": "escola",
+      "level": 2,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "A escola abre cedo.",
+      "spoken": "escola"
+    },
+    {
+      "id": "igreja",
+      "word": "igreja",
+      "upper": "IGREJA",
+      "lower": "igreja",
+      "syllables": [
+        "i",
+        "gre",
+        "ja"
+      ],
+      "initial": "I",
+      "phoneme": "i",
+      "rhyme": "EJA",
+      "icon": "igreja",
+      "level": 2,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "A igreja fica na praça.",
+      "spoken": "igreja"
+    },
+    {
+      "id": "ilha",
+      "word": "ilha",
+      "upper": "ILHA",
+      "lower": "ilha",
+      "syllables": [
+        "i",
+        "lha"
+      ],
+      "initial": "I",
+      "phoneme": "i",
+      "rhyme": "ILHA",
+      "icon": "ilha",
+      "level": 2,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "A ilha fica no mar.",
+      "spoken": "ilha"
+    },
+    {
+      "id": "imã",
+      "word": "imã",
+      "upper": "IMÃ",
+      "lower": "imã",
+      "syllables": [
+        "i",
+        "mã"
+      ],
+      "initial": "I",
+      "phoneme": "i",
+      "rhyme": "A",
+      "icon": "imã",
+      "level": 2,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "O imã puxa o metal.",
+      "spoken": "imã"
+    },
+    {
+      "id": "ovo",
+      "word": "ovo",
+      "upper": "OVO",
+      "lower": "ovo",
+      "syllables": [
+        "o",
+        "vo"
+      ],
+      "initial": "O",
+      "phoneme": "o",
+      "rhyme": "OVO",
+      "icon": "ovo",
+      "level": 1,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "O ovo está no ninho.",
+      "spoken": "ovo"
+    },
+    {
+      "id": "olho",
+      "word": "olho",
+      "upper": "OLHO",
+      "lower": "olho",
+      "syllables": [
+        "o",
+        "lho"
+      ],
+      "initial": "O",
+      "phoneme": "o",
+      "rhyme": "OLHO",
+      "icon": "olho",
+      "level": 1,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "O olho observa a letra.",
+      "spoken": "olho"
+    },
+    {
+      "id": "orelha",
+      "word": "orelha",
+      "upper": "ORELHA",
+      "lower": "orelha",
+      "syllables": [
+        "o",
+        "re",
+        "lha"
+      ],
+      "initial": "O",
+      "phoneme": "o",
+      "rhyme": "ELHA",
+      "icon": "orelha",
+      "level": 2,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "A orelha escuta o som.",
+      "spoken": "orelha"
+    },
+    {
+      "id": "ônibus",
+      "word": "ônibus",
+      "upper": "ÔNIBUS",
+      "lower": "ônibus",
+      "syllables": [
+        "ô",
+        "ni",
+        "bus"
+      ],
+      "initial": "Ô",
+      "phoneme": "o",
+      "rhyme": "US",
+      "icon": "ônibus",
+      "level": 3,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "O ônibus para na escola.",
+      "spoken": "ônibus"
+    },
+    {
+      "id": "unha",
+      "word": "unha",
+      "upper": "UNHA",
+      "lower": "unha",
+      "syllables": [
+        "u",
+        "nha"
+      ],
+      "initial": "U",
+      "phoneme": "u",
+      "rhyme": "UNHA",
+      "icon": "unha",
+      "level": 1,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "A unha está limpa.",
+      "spoken": "unha"
+    },
+    {
+      "id": "urso",
+      "word": "urso",
+      "upper": "URSO",
+      "lower": "urso",
+      "syllables": [
+        "ur",
+        "so"
+      ],
+      "initial": "U",
+      "phoneme": "u",
+      "rhyme": "URSO",
+      "icon": "urso",
+      "level": 2,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "O urso dorme na caverna.",
+      "spoken": "urso"
+    },
+    {
+      "id": "livro",
+      "word": "livro",
+      "upper": "LIVRO",
+      "lower": "livro",
+      "syllables": [
+        "li",
+        "vro"
+      ],
+      "initial": "L",
+      "phoneme": "l",
+      "rhyme": "IVRO",
+      "icon": "livro",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "O livro está na mesa.",
+      "spoken": "livro"
+    },
+    {
+      "id": "leite",
+      "word": "leite",
+      "upper": "LEITE",
+      "lower": "leite",
+      "syllables": [
+        "lei",
+        "te"
+      ],
+      "initial": "L",
+      "phoneme": "l",
+      "rhyme": "EITE",
+      "icon": "leite",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "O gato bebe leite.",
+      "spoken": "leite"
+    },
+    {
+      "id": "água",
+      "word": "água",
+      "upper": "ÁGUA",
+      "lower": "água",
+      "syllables": [
+        "á",
+        "gua"
+      ],
+      "initial": "Á",
+      "phoneme": "a",
+      "rhyme": "AGUA",
+      "icon": "água",
+      "level": 2,
+      "skills": [
+        "vogais",
+        "fonemas",
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "Lave as mãos com água.",
+      "spoken": "água"
+    },
+    {
+      "id": "campo",
+      "word": "campo",
+      "upper": "CAMPO",
+      "lower": "campo",
+      "syllables": [
+        "cam",
+        "po"
+      ],
+      "initial": "C",
+      "phoneme": "k",
+      "rhyme": "AMPO",
+      "icon": "campo",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "A bola rola no campo.",
+      "spoken": "campo"
+    },
+    {
+      "id": "chave",
+      "word": "chave",
+      "upper": "CHAVE",
+      "lower": "chave",
+      "syllables": [
+        "cha",
+        "ve"
+      ],
+      "initial": "C",
+      "phoneme": "ch",
+      "rhyme": "AVE",
+      "icon": "chave",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "A chave abre a porta.",
+      "spoken": "chave"
+    },
+    {
+      "id": "praia",
+      "word": "praia",
+      "upper": "PRAIA",
+      "lower": "praia",
+      "syllables": [
+        "prai",
+        "a"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "AIA",
+      "icon": "praia",
+      "level": 3,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "A praia tem areia.",
+      "spoken": "praia"
+    },
+    {
+      "id": "brinco",
+      "word": "brinco",
+      "upper": "BRINCO",
+      "lower": "brinco",
+      "syllables": [
+        "brin",
+        "co"
+      ],
+      "initial": "B",
+      "phoneme": "b",
+      "rhyme": "INCO",
+      "icon": "brinco",
+      "level": 3,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "O brinco é pequeno.",
+      "spoken": "brinco"
+    },
+    {
+      "id": "flor",
+      "word": "flor",
+      "upper": "FLOR",
+      "lower": "flor",
+      "syllables": [
+        "flor"
+      ],
+      "initial": "F",
+      "phoneme": "f",
+      "rhyme": "OR",
+      "icon": "flor",
+      "level": 3,
+      "skills": [
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "A flor nasce no jardim.",
+      "spoken": "flor"
+    },
+    {
+      "id": "mãos",
+      "word": "mãos",
+      "upper": "MÃOS",
+      "lower": "mãos",
+      "syllables": [
+        "mãos"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "AOS",
+      "icon": "mãos",
+      "level": 3,
+      "skills": [
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "Lave as mãos com água.",
+      "spoken": "mãos"
+    },
+    {
+      "id": "ponte",
+      "word": "ponte",
+      "upper": "PONTE",
+      "lower": "ponte",
+      "syllables": [
+        "pon",
+        "te"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "ONTE",
+      "icon": "ponte",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "A ponte liga as trilhas.",
+      "spoken": "ponte"
+    },
+    {
+      "id": "porta",
+      "word": "porta",
+      "upper": "PORTA",
+      "lower": "porta",
+      "syllables": [
+        "por",
+        "ta"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "ORTA",
+      "icon": "porta",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "A porta da casa abre.",
+      "spoken": "porta"
+    },
+    {
+      "id": "fogo",
+      "word": "fogo",
+      "upper": "FOGO",
+      "lower": "fogo",
+      "syllables": [
+        "fo",
+        "go"
+      ],
+      "initial": "F",
+      "phoneme": "f",
+      "rhyme": "OGO",
+      "icon": "fogo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O fogo da vela é pequeno.",
+      "spoken": "fogo"
+    },
+    {
+      "id": "cama",
+      "word": "cama",
+      "upper": "CAMA",
+      "lower": "cama",
+      "syllables": [
+        "ca",
+        "ma"
+      ],
+      "initial": "C",
+      "phoneme": "k",
+      "rhyme": "AMA",
+      "icon": "cama",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A cama está arrumada.",
+      "spoken": "cama"
+    },
+    {
+      "id": "sol",
+      "word": "sol",
+      "upper": "SOL",
+      "lower": "sol",
+      "syllables": [
+        "sol"
+      ],
+      "initial": "S",
+      "phoneme": "s",
+      "rhyme": "OL",
+      "icon": "sol",
+      "level": 3,
+      "skills": [
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "O sol ilumina o vale.",
+      "spoken": "sol"
+    },
+    {
+      "id": "lua",
+      "word": "lua",
+      "upper": "LUA",
+      "lower": "lua",
+      "syllables": [
+        "lu",
+        "a"
+      ],
+      "initial": "L",
+      "phoneme": "l",
+      "rhyme": "UA",
+      "icon": "lua",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "A lua aparece à noite.",
+      "spoken": "lua"
+    },
+    {
+      "id": "mar",
+      "word": "mar",
+      "upper": "MAR",
+      "lower": "mar",
+      "syllables": [
+        "mar"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "AR",
+      "icon": "mar",
+      "level": 3,
+      "skills": [
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "O mar está calmo.",
+      "spoken": "mar"
+    },
+    {
+      "id": "pão",
+      "word": "pão",
+      "upper": "PÃO",
+      "lower": "pão",
+      "syllables": [
+        "pão"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "AO",
+      "icon": "pão",
+      "level": 3,
+      "skills": [
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "O pão está na mesa.",
+      "spoken": "pão"
+    },
+    {
+      "id": "mel",
+      "word": "mel",
+      "upper": "MEL",
+      "lower": "mel",
+      "syllables": [
+        "mel"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "EL",
+      "icon": "mel",
+      "level": 3,
+      "skills": [
+        "letra_inicial",
+        "leitura_palavra"
+      ],
+      "example": "A abelha faz mel.",
+      "spoken": "mel"
+    },
+    {
+      "id": "rio",
+      "word": "rio",
+      "upper": "RIO",
+      "lower": "rio",
+      "syllables": [
+        "ri",
+        "o"
+      ],
+      "initial": "R",
+      "phoneme": "r",
+      "rhyme": "IO",
+      "icon": "rio",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "O pato nada no rio.",
+      "spoken": "rio"
+    },
+    {
+      "id": "ninho",
+      "word": "ninho",
+      "upper": "NINHO",
+      "lower": "ninho",
+      "syllables": [
+        "ni",
+        "nho"
+      ],
+      "initial": "N",
+      "phoneme": "n",
+      "rhyme": "INHO",
+      "icon": "ninho",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "O ovo está no ninho.",
+      "spoken": "ninho"
+    },
+    {
+      "id": "navio",
+      "word": "navio",
+      "upper": "NAVIO",
+      "lower": "navio",
+      "syllables": [
+        "na",
+        "vi",
+        "o"
+      ],
+      "initial": "N",
+      "phoneme": "n",
+      "rhyme": "IO",
+      "icon": "navio",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O navio cruza o mar.",
+      "spoken": "navio"
+    },
+    {
+      "id": "fada",
+      "word": "fada",
+      "upper": "FADA",
+      "lower": "fada",
+      "syllables": [
+        "fa",
+        "da"
+      ],
+      "initial": "F",
+      "phoneme": "f",
+      "rhyme": "ADA",
+      "icon": "fada",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A fada cuida das flores.",
+      "spoken": "fada"
+    },
+    {
+      "id": "rato",
+      "word": "rato",
+      "upper": "RATO",
+      "lower": "rato",
+      "syllables": [
+        "ra",
+        "to"
+      ],
+      "initial": "R",
+      "phoneme": "r",
+      "rhyme": "ATO",
+      "icon": "rato",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O rato come milho.",
+      "spoken": "rato"
+    },
+    {
+      "id": "mato",
+      "word": "mato",
+      "upper": "MATO",
+      "lower": "mato",
+      "syllables": [
+        "ma",
+        "to"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "ATO",
+      "icon": "mato",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O mato cresce no campo.",
+      "spoken": "mato"
+    },
+    {
+      "id": "moto",
+      "word": "moto",
+      "upper": "MOTO",
+      "lower": "moto",
+      "syllables": [
+        "mo",
+        "to"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "OTO",
+      "icon": "moto",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A moto anda na rua.",
+      "spoken": "moto"
+    },
+    {
+      "id": "boto",
+      "word": "boto",
+      "upper": "BOTO",
+      "lower": "boto",
+      "syllables": [
+        "bo",
+        "to"
+      ],
+      "initial": "B",
+      "phoneme": "b",
+      "rhyme": "OTO",
+      "icon": "boto",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O boto nada no rio.",
+      "spoken": "boto"
+    },
+    {
+      "id": "bala",
+      "word": "bala",
+      "upper": "BALA",
+      "lower": "bala",
+      "syllables": [
+        "ba",
+        "la"
+      ],
+      "initial": "B",
+      "phoneme": "b",
+      "rhyme": "ALA",
+      "icon": "bala",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A bala é doce.",
+      "spoken": "bala"
+    },
+    {
+      "id": "nabo",
+      "word": "nabo",
+      "upper": "NABO",
+      "lower": "nabo",
+      "syllables": [
+        "na",
+        "bo"
+      ],
+      "initial": "N",
+      "phoneme": "n",
+      "rhyme": "ABO",
+      "icon": "nabo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O nabo cresce na terra.",
+      "spoken": "nabo"
+    },
+    {
+      "id": "rabo",
+      "word": "rabo",
+      "upper": "RABO",
+      "lower": "rabo",
+      "syllables": [
+        "ra",
+        "bo"
+      ],
+      "initial": "R",
+      "phoneme": "r",
+      "rhyme": "ABO",
+      "icon": "rabo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O rabo do gato balança.",
+      "spoken": "rabo"
+    },
+    {
+      "id": "lama",
+      "word": "lama",
+      "upper": "LAMA",
+      "lower": "lama",
+      "syllables": [
+        "la",
+        "ma"
+      ],
+      "initial": "L",
+      "phoneme": "l",
+      "rhyme": "AMA",
+      "icon": "lama",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A lama fica no chão.",
+      "spoken": "lama"
+    },
+    {
+      "id": "jaca",
+      "word": "jaca",
+      "upper": "JACA",
+      "lower": "jaca",
+      "syllables": [
+        "ja",
+        "ca"
+      ],
+      "initial": "J",
+      "phoneme": "j",
+      "rhyme": "ACA",
+      "icon": "jaca",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A jaca é uma fruta grande.",
+      "spoken": "jaca"
+    },
+    {
+      "id": "lado",
+      "word": "lado",
+      "upper": "LADO",
+      "lower": "lado",
+      "syllables": [
+        "la",
+        "do"
+      ],
+      "initial": "L",
+      "phoneme": "l",
+      "rhyme": "ADO",
+      "icon": "lado",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O copo está ao lado.",
+      "spoken": "lado"
+    },
+    {
+      "id": "rena",
+      "word": "rena",
+      "upper": "RENA",
+      "lower": "rena",
+      "syllables": [
+        "re",
+        "na"
+      ],
+      "initial": "R",
+      "phoneme": "r",
+      "rhyme": "ENA",
+      "icon": "rena",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A rena tem chifres.",
+      "spoken": "rena"
+    },
+    {
+      "id": "gota",
+      "word": "gota",
+      "upper": "GOTA",
+      "lower": "gota",
+      "syllables": [
+        "go",
+        "ta"
+      ],
+      "initial": "G",
+      "phoneme": "g",
+      "rhyme": "OTA",
+      "icon": "gota",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A gota cai da folha.",
+      "spoken": "gota"
+    },
+    {
+      "id": "nata",
+      "word": "nata",
+      "upper": "NATA",
+      "lower": "nata",
+      "syllables": [
+        "na",
+        "ta"
+      ],
+      "initial": "N",
+      "phoneme": "n",
+      "rhyme": "ATA",
+      "icon": "nata",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A nata fica no leite.",
+      "spoken": "nata"
+    },
+    {
+      "id": "capa",
+      "word": "capa",
+      "upper": "CAPA",
+      "lower": "capa",
+      "syllables": [
+        "ca",
+        "pa"
+      ],
+      "initial": "C",
+      "phoneme": "k",
+      "rhyme": "APA",
+      "icon": "capa",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A capa cobre o livro.",
+      "spoken": "capa"
+    },
+    {
+      "id": "chuva",
+      "word": "chuva",
+      "upper": "CHUVA",
+      "lower": "chuva",
+      "syllables": [
+        "chu",
+        "va"
+      ],
+      "initial": "C",
+      "phoneme": "ch",
+      "rhyme": "UVA",
+      "icon": "chuva",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A chuva molha o campo.",
+      "spoken": "chuva"
+    },
+    {
+      "id": "rolo",
+      "word": "rolo",
+      "upper": "ROLO",
+      "lower": "rolo",
+      "syllables": [
+        "ro",
+        "lo"
+      ],
+      "initial": "R",
+      "phoneme": "r",
+      "rhyme": "OLO",
+      "icon": "rolo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O rolo de fita é redondo.",
+      "spoken": "rolo"
+    },
+    {
+      "id": "jogo",
+      "word": "jogo",
+      "upper": "JOGO",
+      "lower": "jogo",
+      "syllables": [
+        "jo",
+        "go"
+      ],
+      "initial": "J",
+      "phoneme": "j",
+      "rhyme": "OGO",
+      "icon": "jogo",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O jogo está na mesa.",
+      "spoken": "jogo"
+    },
+    {
+      "id": "mola",
+      "word": "mola",
+      "upper": "MOLA",
+      "lower": "mola",
+      "syllables": [
+        "mo",
+        "la"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "OLA",
+      "icon": "mola",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A mola estica e volta.",
+      "spoken": "mola"
+    },
+    {
+      "id": "sino",
+      "word": "sino",
+      "upper": "SINO",
+      "lower": "sino",
+      "syllables": [
+        "si",
+        "no"
+      ],
+      "initial": "S",
+      "phoneme": "s",
+      "rhyme": "INO",
+      "icon": "sino",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O sino toca na igreja.",
+      "spoken": "sino"
+    },
+    {
+      "id": "pino",
+      "word": "pino",
+      "upper": "PINO",
+      "lower": "pino",
+      "syllables": [
+        "pi",
+        "no"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "INO",
+      "icon": "pino",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "O pino segura o papel.",
+      "spoken": "pino"
+    },
+    {
+      "id": "fila",
+      "word": "fila",
+      "upper": "FILA",
+      "lower": "fila",
+      "syllables": [
+        "fi",
+        "la"
+      ],
+      "initial": "F",
+      "phoneme": "f",
+      "rhyme": "ILA",
+      "icon": "fila",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A fila está na escola.",
+      "spoken": "fila"
+    },
+    {
+      "id": "mula",
+      "word": "mula",
+      "upper": "MULA",
+      "lower": "mula",
+      "syllables": [
+        "mu",
+        "la"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "ULA",
+      "icon": "mula",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A mula caminha devagar.",
+      "spoken": "mula"
+    },
+    {
+      "id": "rosa",
+      "word": "rosa",
+      "upper": "ROSA",
+      "lower": "rosa",
+      "syllables": [
+        "ro",
+        "sa"
+      ],
+      "initial": "R",
+      "phoneme": "r",
+      "rhyme": "OSA",
+      "icon": "rosa",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A rosa é uma flor.",
+      "spoken": "rosa"
+    },
+    {
+      "id": "boia",
+      "word": "boia",
+      "upper": "BOIA",
+      "lower": "boia",
+      "syllables": [
+        "boi",
+        "a"
+      ],
+      "initial": "B",
+      "phoneme": "b",
+      "rhyme": "OIA",
+      "icon": "boia",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "A boia flutua na água.",
+      "spoken": "boia"
+    },
+    {
+      "id": "loja",
+      "word": "loja",
+      "upper": "LOJA",
+      "lower": "loja",
+      "syllables": [
+        "lo",
+        "ja"
+      ],
+      "initial": "L",
+      "phoneme": "l",
+      "rhyme": "OJA",
+      "icon": "loja",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A loja vende pão.",
+      "spoken": "loja"
+    },
+    {
+      "id": "milho",
+      "word": "milho",
+      "upper": "MILHO",
+      "lower": "milho",
+      "syllables": [
+        "mi",
+        "lho"
+      ],
+      "initial": "M",
+      "phoneme": "m",
+      "rhyme": "ILHO",
+      "icon": "milho",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "O milho está maduro.",
+      "spoken": "milho"
+    },
+    {
+      "id": "pilha",
+      "word": "pilha",
+      "upper": "PILHA",
+      "lower": "pilha",
+      "syllables": [
+        "pi",
+        "lha"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "ILHA",
+      "icon": "pilha",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A pilha acende a lanterna.",
+      "spoken": "pilha"
+    },
+    {
+      "id": "folha",
+      "word": "folha",
+      "upper": "FOLHA",
+      "lower": "folha",
+      "syllables": [
+        "fo",
+        "lha"
+      ],
+      "initial": "F",
+      "phoneme": "f",
+      "rhyme": "OLHA",
+      "icon": "folha",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "A folha cai da árvore.",
+      "spoken": "folha"
+    },
+    {
+      "id": "banho",
+      "word": "banho",
+      "upper": "BANHO",
+      "lower": "banho",
+      "syllables": [
+        "ba",
+        "nho"
+      ],
+      "initial": "B",
+      "phoneme": "b",
+      "rhyme": "ANHO",
+      "icon": "banho",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "O banho usa água.",
+      "spoken": "banho"
+    },
+    {
+      "id": "sofá",
+      "word": "sofá",
+      "upper": "SOFÁ",
+      "lower": "sofá",
+      "syllables": [
+        "so",
+        "fá"
+      ],
+      "initial": "S",
+      "phoneme": "s",
+      "rhyme": "OFA",
+      "icon": "sofá",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O sofá está na sala.",
+      "spoken": "sofá"
+    },
+    {
+      "id": "boné",
+      "word": "boné",
+      "upper": "BONÉ",
+      "lower": "boné",
+      "syllables": [
+        "bo",
+        "né"
+      ],
+      "initial": "B",
+      "phoneme": "b",
+      "rhyme": "ONE",
+      "icon": "boné",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O boné cobre a cabeça.",
+      "spoken": "boné"
+    },
+    {
+      "id": "boca",
+      "word": "boca",
+      "upper": "BOCA",
+      "lower": "boca",
+      "syllables": [
+        "bo",
+        "ca"
+      ],
+      "initial": "B",
+      "phoneme": "b",
+      "rhyme": "OCA",
+      "icon": "boca",
+      "level": 1,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A boca fala a letra.",
+      "spoken": "boca"
+    },
+    {
+      "id": "peixe",
+      "word": "peixe",
+      "upper": "PEIXE",
+      "lower": "peixe",
+      "syllables": [
+        "pei",
+        "xe"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "EIXE",
+      "icon": "peixe",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "O peixe nada no rio.",
+      "spoken": "peixe"
+    },
+    {
+      "id": "coruja",
+      "word": "coruja",
+      "upper": "CORUJA",
+      "lower": "coruja",
+      "syllables": [
+        "co",
+        "ru",
+        "ja"
+      ],
+      "initial": "C",
+      "phoneme": "k",
+      "rhyme": "UJA",
+      "icon": "coruja",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A coruja vê de noite.",
+      "spoken": "coruja"
+    },
+    {
+      "id": "girafa",
+      "word": "girafa",
+      "upper": "GIRAFA",
+      "lower": "girafa",
+      "syllables": [
+        "gi",
+        "ra",
+        "fa"
+      ],
+      "initial": "G",
+      "phoneme": "j",
+      "rhyme": "AFA",
+      "icon": "girafa",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A girafa é alta.",
+      "spoken": "girafa"
+    },
+    {
+      "id": "camisa",
+      "word": "camisa",
+      "upper": "CAMISA",
+      "lower": "camisa",
+      "syllables": [
+        "ca",
+        "mi",
+        "sa"
+      ],
+      "initial": "C",
+      "phoneme": "k",
+      "rhyme": "ISA",
+      "icon": "camisa",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A camisa está limpa.",
+      "spoken": "camisa"
+    },
+    {
+      "id": "canoa",
+      "word": "canoa",
+      "upper": "CANOA",
+      "lower": "canoa",
+      "syllables": [
+        "ca",
+        "no",
+        "a"
+      ],
+      "initial": "C",
+      "phoneme": "k",
+      "rhyme": "OA",
+      "icon": "canoa",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A canoa desce o rio.",
+      "spoken": "canoa"
+    },
+    {
+      "id": "jacaré",
+      "word": "jacaré",
+      "upper": "JACARÉ",
+      "lower": "jacaré",
+      "syllables": [
+        "ja",
+        "ca",
+        "ré"
+      ],
+      "initial": "J",
+      "phoneme": "j",
+      "rhyme": "ARE",
+      "icon": "jacaré",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "O jacaré vive no rio.",
+      "spoken": "jacaré"
+    },
+    {
+      "id": "cenoura",
+      "word": "cenoura",
+      "upper": "CENOURA",
+      "lower": "cenoura",
+      "syllables": [
+        "ce",
+        "nou",
+        "ra"
+      ],
+      "initial": "C",
+      "phoneme": "s",
+      "rhyme": "OURA",
+      "icon": "cenoura",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "A cenoura é laranja.",
+      "spoken": "cenoura"
+    },
+    {
+      "id": "batata",
+      "word": "batata",
+      "upper": "BATATA",
+      "lower": "batata",
+      "syllables": [
+        "ba",
+        "ta",
+        "ta"
+      ],
+      "initial": "B",
+      "phoneme": "b",
+      "rhyme": "ATA",
+      "icon": "batata",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra",
+        "rima"
+      ],
+      "example": "A batata está na panela.",
+      "spoken": "batata"
+    },
+    {
+      "id": "galinha",
+      "word": "galinha",
+      "upper": "GALINHA",
+      "lower": "galinha",
+      "syllables": [
+        "ga",
+        "li",
+        "nha"
+      ],
+      "initial": "G",
+      "phoneme": "g",
+      "rhyme": "INHA",
+      "icon": "galinha",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "ordem_silabica",
+        "leitura_palavra"
+      ],
+      "example": "A galinha põe um ovo.",
+      "spoken": "galinha"
+    },
+    {
+      "id": "porco",
+      "word": "porco",
+      "upper": "PORCO",
+      "lower": "porco",
+      "syllables": [
+        "por",
+        "co"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "ORCO",
+      "icon": "porco",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "O porco vive na fazenda.",
+      "spoken": "porco"
+    },
+    {
+      "id": "polvo",
+      "word": "polvo",
+      "upper": "POLVO",
+      "lower": "polvo",
+      "syllables": [
+        "pol",
+        "vo"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "OLVO",
+      "icon": "polvo",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "O polvo vive no mar.",
+      "spoken": "polvo"
+    },
+    {
+      "id": "dente",
+      "word": "dente",
+      "upper": "DENTE",
+      "lower": "dente",
+      "syllables": [
+        "den",
+        "te"
+      ],
+      "initial": "D",
+      "phoneme": "d",
+      "rhyme": "ENTE",
+      "icon": "dente",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "O dente fica na boca.",
+      "spoken": "dente"
+    },
+    {
+      "id": "pedra",
+      "word": "pedra",
+      "upper": "PEDRA",
+      "lower": "pedra",
+      "syllables": [
+        "pe",
+        "dra"
+      ],
+      "initial": "P",
+      "phoneme": "p",
+      "rhyme": "EDRA",
+      "icon": "pedra",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "A pedra está no caminho.",
+      "spoken": "pedra"
+    },
+    {
+      "id": "nuvem",
+      "word": "nuvem",
+      "upper": "NUVEM",
+      "lower": "nuvem",
+      "syllables": [
+        "nu",
+        "vem"
+      ],
+      "initial": "N",
+      "phoneme": "n",
+      "rhyme": "UVEM",
+      "icon": "nuvem",
+      "level": 2,
+      "skills": [
+        "letra_inicial",
+        "silabas",
+        "leitura_palavra"
+      ],
+      "example": "A nuvem cobre o sol.",
+      "spoken": "nuvem"
+    }
+  ],
+  "rhymes": [
+    [
+      "pato",
+      "gato"
+    ],
+    [
+      "mala",
+      "sala"
+    ],
+    [
+      "bola",
+      "cola"
+    ],
+    [
+      "vela",
+      "tela"
+    ],
+    [
+      "dedo",
+      "medo"
+    ],
+    [
+      "sapo",
+      "papo"
+    ],
+    [
+      "faca",
+      "vaca"
+    ],
+    [
+      "galo",
+      "ralo"
+    ],
+    [
+      "pena",
+      "cena"
+    ],
+    [
+      "selo",
+      "gelo"
+    ],
+    [
+      "nota",
+      "bota"
+    ],
+    [
+      "lata",
+      "pata"
+    ],
+    [
+      "luva",
+      "uva"
+    ],
+    [
+      "bico",
+      "pico"
+    ],
+    [
+      "pera",
+      "cera"
+    ],
+    [
+      "dado",
+      "lado"
+    ],
+    [
+      "rede",
+      "sede"
+    ],
+    [
+      "rato",
+      "mato"
+    ],
+    [
+      "nabo",
+      "rabo"
+    ],
+    [
+      "sino",
+      "pino"
+    ],
+    [
+      "pilha",
+      "ilha"
+    ],
+    [
+      "bola",
+      "mola"
+    ],
+    [
+      "luva",
+      "chuva"
+    ],
+    [
+      "pena",
+      "rena"
+    ],
+    [
+      "faca",
+      "jaca"
+    ],
+    [
+      "lata",
+      "nata"
+    ]
+  ],
+  "sentences": [
+    {
+      "id": "s01",
+      "tiles": [
+        "O",
+        "GATO",
+        "BEBE",
+        "LEITE"
+      ],
+      "blank": "GATO",
+      "distractors": [
+        "PATO",
+        "SAPO",
+        "BOLA"
+      ],
+      "image": "gato",
+      "spoken": "O gato bebe leite."
+    },
+    {
+      "id": "s02",
+      "tiles": [
+        "A",
+        "BOLA",
+        "ROLA",
+        "NO",
+        "CAMPO"
+      ],
+      "blank": "BOLA",
+      "distractors": [
+        "MALA",
+        "CASA",
+        "VELA"
+      ],
+      "image": "bola",
+      "spoken": "A bola rola no campo."
+    },
+    {
+      "id": "s03",
+      "tiles": [
+        "LAVE",
+        "AS",
+        "MÃOS",
+        "COM",
+        "ÁGUA"
+      ],
+      "blank": "MÃOS",
+      "distractors": [
+        "PÃO",
+        "MEL",
+        "SOL"
+      ],
+      "image": "mãos",
+      "spoken": "Lave as mãos com água."
+    },
+    {
+      "id": "s04",
+      "tiles": [
+        "O",
+        "ÔNIBUS",
+        "PARA",
+        "NA",
+        "ESCOLA"
+      ],
+      "blank": "ÔNIBUS",
+      "distractors": [
+        "GATO",
+        "BOLO",
+        "SAPO"
+      ],
+      "image": "ônibus",
+      "spoken": "O ônibus para na escola."
+    },
+    {
+      "id": "s05",
+      "tiles": [
+        "A",
+        "MENINA",
+        "LÊ",
+        "UM",
+        "LIVRO"
+      ],
+      "blank": "LIVRO",
+      "distractors": [
+        "BOLO",
+        "SAPO",
+        "MAPA"
+      ],
+      "image": "livro",
+      "spoken": "A menina lê um livro."
+    },
+    {
+      "id": "s06",
+      "tiles": [
+        "O",
+        "SAPO",
+        "PULA",
+        "NO",
+        "RIO"
+      ],
+      "blank": "SAPO",
+      "distractors": [
+        "GATO",
+        "GALO",
+        "DADO"
+      ],
+      "image": "sapo",
+      "spoken": "O sapo pula no rio."
+    },
+    {
+      "id": "s07",
+      "tiles": [
+        "O",
+        "MENINO",
+        "COME",
+        "BOLO"
+      ],
+      "blank": "BOLO",
+      "distractors": [
+        "SUCO",
+        "PÃO",
+        "MEL"
+      ],
+      "image": "bolo",
+      "spoken": "O menino come bolo."
+    },
+    {
+      "id": "s08",
+      "tiles": [
+        "A",
+        "CASA",
+        "TEM",
+        "UMA",
+        "PORTA"
+      ],
+      "blank": "CASA",
+      "distractors": [
+        "BOLA",
+        "VACA",
+        "PIPA"
+      ],
+      "image": "casa",
+      "spoken": "A casa tem uma porta."
+    },
+    {
+      "id": "s09",
+      "tiles": [
+        "A",
+        "VACA",
+        "BEBE",
+        "ÁGUA"
+      ],
+      "blank": "VACA",
+      "distractors": [
+        "FOCA",
+        "PATO",
+        "LOBO"
+      ],
+      "image": "vaca",
+      "spoken": "A vaca bebe água."
+    },
+    {
+      "id": "s10",
+      "tiles": [
+        "O",
+        "PATO",
+        "NADA",
+        "NO",
+        "RIO"
+      ],
+      "blank": "PATO",
+      "distractors": [
+        "GATO",
+        "SAPO",
+        "TATU"
+      ],
+      "image": "pato",
+      "spoken": "O pato nada no rio."
+    },
+    {
+      "id": "s11",
+      "tiles": [
+        "A",
+        "PIPA",
+        "SOBE",
+        "NO",
+        "CÉU"
+      ],
+      "blank": "PIPA",
+      "distractors": [
+        "BOLA",
+        "FLOR",
+        "LUA"
+      ],
+      "image": "pipa",
+      "spoken": "A pipa sobe no céu."
+    },
+    {
+      "id": "s12",
+      "tiles": [
+        "O",
+        "MACACO",
+        "COME",
+        "BANANA"
+      ],
+      "blank": "MACACO",
+      "distractors": [
+        "TATU",
+        "PATO",
+        "LOBO"
+      ],
+      "image": "macaco",
+      "spoken": "O macaco come banana."
+    },
+    {
+      "id": "s13",
+      "tiles": [
+        "A",
+        "JANELA",
+        "ESTÁ",
+        "ABERTA"
+      ],
+      "blank": "JANELA",
+      "distractors": [
+        "VACA",
+        "LUA",
+        "UVA"
+      ],
+      "image": "janela",
+      "spoken": "A janela está aberta."
+    },
+    {
+      "id": "s14",
+      "tiles": [
+        "O",
+        "CAVALO",
+        "CORRE",
+        "NO",
+        "CAMPO"
+      ],
+      "blank": "CAVALO",
+      "distractors": [
+        "GATO",
+        "LOBO",
+        "TATU"
+      ],
+      "image": "cavalo",
+      "spoken": "O cavalo corre no campo."
+    },
+    {
+      "id": "s15",
+      "tiles": [
+        "A",
+        "PIPOCA",
+        "ESTÁ",
+        "QUENTE"
+      ],
+      "blank": "PIPOCA",
+      "distractors": [
+        "PANELA",
+        "BANANA",
+        "BOLA"
+      ],
+      "image": "pipoca",
+      "spoken": "A pipoca está quente."
+    },
+    {
+      "id": "s16",
+      "tiles": [
+        "O",
+        "TOMATE",
+        "É",
+        "VERMELHO"
+      ],
+      "blank": "TOMATE",
+      "distractors": [
+        "BANANA",
+        "UVA",
+        "MEL"
+      ],
+      "image": "tomate",
+      "spoken": "O tomate é vermelho."
+    },
+    {
+      "id": "s17",
+      "tiles": [
+        "A",
+        "ESTRELA",
+        "BRILHA",
+        "NO",
+        "CÉU"
+      ],
+      "blank": "ESTRELA",
+      "distractors": [
+        "LUA",
+        "SOL",
+        "FLOR"
+      ],
+      "image": "estrela",
+      "spoken": "A estrela brilha no céu."
+    },
+    {
+      "id": "s18",
+      "tiles": [
+        "O",
+        "URSO",
+        "DORME",
+        "NA",
+        "CAMA"
+      ],
+      "blank": "URSO",
+      "distractors": [
+        "GATO",
+        "LOBO",
+        "FOCA"
+      ],
+      "image": "urso",
+      "spoken": "O urso dorme na cama."
+    },
+    {
+      "id": "s19",
+      "tiles": [
+        "A",
+        "ABELHA",
+        "FAZ",
+        "MEL"
+      ],
+      "blank": "ABELHA",
+      "distractors": [
+        "VACA",
+        "FOCA",
+        "GIRAFA"
+      ],
+      "image": "abelha",
+      "spoken": "A abelha faz mel."
+    },
+    {
+      "id": "s20",
+      "tiles": [
+        "O",
+        "AVIÃO",
+        "VOA",
+        "ALTO"
+      ],
+      "blank": "AVIÃO",
+      "distractors": [
+        "NAVIO",
+        "ÔNIBUS",
+        "PIPA"
+      ],
+      "image": "avião",
+      "spoken": "O avião voa alto."
+    },
+    {
+      "id": "s21",
+      "tiles": [
+        "O",
+        "LIVRO",
+        "ESTÁ",
+        "NA",
+        "MESA"
+      ],
+      "blank": "LIVRO",
+      "distractors": [
+        "BOLO",
+        "SAPO",
+        "PATO"
+      ],
+      "image": "livro",
+      "spoken": "O livro está na mesa."
+    },
+    {
+      "id": "s22",
+      "tiles": [
+        "A",
+        "ESCOLA",
+        "ABRE",
+        "CEDO"
+      ],
+      "blank": "ESCOLA",
+      "distractors": [
+        "CASA",
+        "VILA",
+        "PONTE"
+      ],
+      "image": "escola",
+      "spoken": "A escola abre cedo."
+    },
+    {
+      "id": "s23",
+      "tiles": [
+        "O",
+        "GALO",
+        "CANTA",
+        "DE",
+        "MANHÃ"
+      ],
+      "blank": "GALO",
+      "distractors": [
+        "PATO",
+        "LOBO",
+        "SAPO"
+      ],
+      "image": "galo",
+      "spoken": "O galo canta de manhã."
+    },
+    {
+      "id": "s24",
+      "tiles": [
+        "A",
+        "FLOR",
+        "NASCE",
+        "NO",
+        "CAMPO"
+      ],
+      "blank": "FLOR",
+      "distractors": [
+        "ÁRVORE",
+        "BOLA",
+        "CASA"
+      ],
+      "image": "flor",
+      "spoken": "A flor nasce no campo."
+    },
+    {
+      "id": "s25",
+      "tiles": [
+        "O",
+        "SUCO",
+        "ESTÁ",
+        "NO",
+        "COPO"
+      ],
+      "blank": "SUCO",
+      "distractors": [
+        "BOLO",
+        "SAPO",
+        "DADO"
+      ],
+      "image": "suco",
+      "spoken": "O suco está no copo."
+    },
+    {
+      "id": "s26",
+      "tiles": [
+        "A",
+        "MALA",
+        "ESTÁ",
+        "NA",
+        "PORTA"
+      ],
+      "blank": "MALA",
+      "distractors": [
+        "BOLA",
+        "CAMA",
+        "VELA"
+      ],
+      "image": "mala",
+      "spoken": "A mala está na porta."
+    },
+    {
+      "id": "s27",
+      "tiles": [
+        "ESTE",
+        "MAPA",
+        "MOSTRA",
+        "O",
+        "VALE"
+      ],
+      "blank": "MAPA",
+      "distractors": [
+        "LIVRO",
+        "SELO",
+        "DADO"
+      ],
+      "image": "mapa",
+      "spoken": "Este mapa mostra o vale."
+    },
+    {
+      "id": "s28",
+      "tiles": [
+        "A",
+        "CHAVE",
+        "ABRE",
+        "ESTA",
+        "PORTA"
+      ],
+      "blank": "CHAVE",
+      "distractors": [
+        "FACA",
+        "LUPA",
+        "VELA"
+      ],
+      "image": "chave",
+      "spoken": "A chave abre esta porta."
+    },
+    {
+      "id": "s29",
+      "tiles": [
+        "O",
+        "NAVIO",
+        "CRUZA",
+        "ESTE",
+        "MAR"
+      ],
+      "blank": "NAVIO",
+      "distractors": [
+        "AVIÃO",
+        "ÔNIBUS",
+        "PATO"
+      ],
+      "image": "navio",
+      "spoken": "O navio cruza este mar."
+    },
+    {
+      "id": "s30",
+      "tiles": [
+        "A",
+        "FADA",
+        "CUIDA",
+        "DA",
+        "FLOR"
+      ],
+      "blank": "FADA",
+      "distractors": [
+        "ABELHA",
+        "MENINA",
+        "VACA"
+      ],
+      "image": "fada",
+      "spoken": "A fada cuida da flor."
+    },
+    {
+      "id": "s31",
+      "tiles": [
+        "O",
+        "RATO",
+        "COME",
+        "MILHO"
+      ],
+      "blank": "RATO",
+      "distractors": [
+        "GATO",
+        "PATO",
+        "BOLO"
+      ],
+      "image": "rato",
+      "spoken": "O rato come milho."
+    },
+    {
+      "id": "s32",
+      "tiles": [
+        "A",
+        "CHUVA",
+        "MOLHA",
+        "O",
+        "CAMPO"
+      ],
+      "blank": "CHUVA",
+      "distractors": [
+        "BOLA",
+        "FLOR",
+        "CASA"
+      ],
+      "image": "chuva",
+      "spoken": "A chuva molha o campo."
+    },
+    {
+      "id": "s33",
+      "tiles": [
+        "A",
+        "GIRAFA",
+        "É",
+        "ALTA"
+      ],
+      "blank": "GIRAFA",
+      "distractors": [
+        "VACA",
+        "FOCA",
+        "PATO"
+      ],
+      "image": "girafa",
+      "spoken": "A girafa é alta."
+    },
+    {
+      "id": "s34",
+      "tiles": [
+        "O",
+        "PEIXE",
+        "NADA",
+        "NO",
+        "RIO"
+      ],
+      "blank": "PEIXE",
+      "distractors": [
+        "PATO",
+        "SAPO",
+        "NAVIO"
+      ],
+      "image": "peixe",
+      "spoken": "O peixe nada no rio."
+    },
+    {
+      "id": "s35",
+      "tiles": [
+        "A",
+        "CORUJA",
+        "VÊ",
+        "DE",
+        "NOITE"
+      ],
+      "blank": "CORUJA",
+      "distractors": [
+        "GALO",
+        "PATO",
+        "FADA"
+      ],
+      "image": "coruja",
+      "spoken": "A coruja vê de noite."
+    },
+    {
+      "id": "s36",
+      "tiles": [
+        "O",
+        "JACARÉ",
+        "VIVE",
+        "NO",
+        "RIO"
+      ],
+      "blank": "JACARÉ",
+      "distractors": [
+        "SAPO",
+        "PATO",
+        "NAVIO"
+      ],
+      "image": "jacaré",
+      "spoken": "O jacaré vive no rio."
+    },
+    {
+      "id": "s37",
+      "tiles": [
+        "A",
+        "GALINHA",
+        "PÕE",
+        "UM",
+        "OVO"
+      ],
+      "blank": "GALINHA",
+      "distractors": [
+        "VACA",
+        "PATO",
+        "GATO"
+      ],
+      "image": "galinha",
+      "spoken": "A galinha põe um ovo."
+    },
+    {
+      "id": "s38",
+      "tiles": [
+        "A",
+        "ROSA",
+        "É",
+        "UMA",
+        "FLOR"
+      ],
+      "blank": "ROSA",
+      "distractors": [
+        "UVA",
+        "PERA",
+        "BOLA"
+      ],
+      "image": "rosa",
+      "spoken": "A rosa é uma flor."
+    }
+  ]
+}

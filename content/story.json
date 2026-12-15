@@ -1,0 +1,183 @@
+{
+  "speakers": {
+    "narradora": "NARRADORA",
+    "leo": "LÉO",
+    "papaletras": "DR. PAPALETRAS"
+  },
+  "ui": {
+    "welcome": "Vamos resgatar as letras.",
+    "welcome_morning": "Bom dia! | Vamos resgatar as letras.",
+    "welcome_afternoon": "Boa tarde! | Vamos resgatar as letras.",
+    "welcome_evening": "Boa noite! | Vamos resgatar as letras.",
+    "welcome_late": "Boa madrugada! | Vamos resgatar as letras.",
+    "choose_difficulty": "Escolha o jeito de jogar.",
+    "choose_play": "Continuar aventura ou nova aventura?",
+    "world_locked": "Esse mundo ainda está trancado. Termine o mundo anterior primeiro.",
+    "phase_locked": "Essa fase ainda está trancada. Termine a fase anterior primeiro.",
+    "replay_world": "Quase! Precisamos de mais estrelas. Refaça as fases com menos estrelas.",
+    "world_ready": "Estrelas suficientes! Vamos atrás do Doutor Papaletras!",
+    "all_saved": "Você resgatou todas as letras! Pode jogar de novo quando quiser."
+  },
+  "prologue": [
+    {
+      "image": "story_mundos",
+      "who": "narradora",
+      "text": "Era uma vez mundos cheios de letras: floresta, mar, montanhas, deserto e espaço."
+    },
+    {
+      "image": "story_papaletras",
+      "who": "papaletras",
+      "text": "Eu sou o Doutor Papaletras! Vou comer todas as letras, e ninguém mais vai saber ler!"
+    },
+    {
+      "image": "story_apagao",
+      "who": "narradora",
+      "text": "As letras sumiram. Os livros ficaram em branco e os mundos foram apagando."
+    },
+    {
+      "image": "story_leo",
+      "who": "leo",
+      "text": "Oi! Eu sou o Léo. Vou resgatar as letras, e preciso da sua ajuda!"
+    },
+    {
+      "image": "map_1",
+      "who": "papaletras",
+      "text": "Escondi as vogais na Floresta. Vocês nunca vão achar!"
+    },
+    {
+      "image": "map_1",
+      "who": "leo",
+      "text": "Mochila pronta. Vamos à Floresta das Vogais!"
+    }
+  ],
+  "arrivals": {
+    "1": [],
+    "2": [
+      {
+        "image": "map_2",
+        "who": "leo",
+        "text": "Mar das Consoantes! Com a boia, vamos resgatar as consoantes."
+      }
+    ],
+    "3": [
+      {
+        "image": "map_3",
+        "who": "leo",
+        "text": "Montanhas das Sílabas! Gorro no lugar, e cuidado no gelo."
+      }
+    ],
+    "4": [
+      {
+        "image": "map_4",
+        "who": "leo",
+        "text": "Deserto das Palavras! Vamos desenterrar as palavras."
+      }
+    ],
+    "5": [
+      {
+        "image": "map_5",
+        "who": "leo",
+        "text": "Galáxia das Frases! Última parada do Doutor Papaletras."
+      }
+    ]
+  },
+  "transitions": {
+    "1": {
+      "image": "bg_1_10",
+      "panels": [
+        {
+          "image": "bg_1_10",
+          "who": "papaletras",
+          "text": "As vogais voltaram? Ainda tenho as consoantes. Vou para o fundo do mar!"
+        },
+        {
+          "image": "bg_1_10",
+          "who": "leo",
+          "text": "Floresta salva! Vamos atrás dele!"
+        }
+      ]
+    },
+    "2": {
+      "image": "bg_2_10",
+      "panels": [
+        {
+          "image": "bg_2_10",
+          "who": "papaletras",
+          "text": "As consoantes voltaram? Vou congelar as sílabas nas montanhas!"
+        },
+        {
+          "image": "bg_2_10",
+          "who": "leo",
+          "text": "Rumo às montanhas!"
+        }
+      ]
+    },
+    "3": {
+      "image": "bg_3_10",
+      "panels": [
+        {
+          "image": "bg_3_10",
+          "who": "papaletras",
+          "text": "As sílabas voltaram? Vou enterrar as palavras no deserto!"
+        },
+        {
+          "image": "bg_3_10",
+          "who": "leo",
+          "text": "Para o deserto!"
+        }
+      ]
+    },
+    "4": {
+      "image": "bg_4_10",
+      "panels": [
+        {
+          "image": "bg_4_10",
+          "who": "papaletras",
+          "text": "As palavras voltaram? Vou espalhar as frases pelas estrelas!"
+        },
+        {
+          "image": "bg_4_10",
+          "who": "leo",
+          "text": "Último mundo! Agora, para o espaço!"
+        }
+      ]
+    }
+  },
+  "ending": [
+    {
+      "image": "bg_5_10",
+      "who": "papaletras",
+      "text": "Vocês me pegaram! Todas as letras, sílabas, palavras e frases voltaram!"
+    },
+    {
+      "image": "bg_5_10",
+      "who": "leo",
+      "text": "Porque você queria acabar com elas?"
+    },
+    {
+      "image": "bg_5_10",
+      "who": "papaletras",
+      "text": "Porque eu nunca aprendi a ler. Achei que, se ninguém lesse, eu não me sentiria sozinho."
+    },
+    {
+      "image": "story_final",
+      "who": "leo",
+      "text": "Não precisa ter vergonha disso! Ler é melhor junto! A gente te ensina."
+    },
+    {
+      "image": "story_final",
+      "who": "papaletras",
+      "text": "Prometo devolver todas as letras e nunca mais apagar nenhuma história!"
+    },
+    {
+      "image": "story_final",
+      "who": "narradora",
+      "text": "Os mundos ficaram cheios de letras outra vez. E o Doutor Papaletras virou um grande leitor!"
+    },
+    {
+      "image": "story_final",
+      "who": "leo",
+      "text": "Obrigado! Você evitou que a leitura fosse extinta!"
+    }
+  ]
+}

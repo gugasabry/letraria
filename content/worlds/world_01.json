@@ -1,0 +1,111 @@
+{
+  "id": "vale",
+  "title": "Vale das Descobertas",
+  "tagline": "Letras e sons",
+  "music": "vale",
+  "phases": [
+    {
+      "id": 1,
+      "key": "vowels",
+      "title": "Portal das Vogais",
+      "objective": "Reconhecer as vogais A, E, I, O e U.",
+      "skill": "vogais",
+      "biome": "portal",
+      "blurb": "Leve a vogal luminosa até a cesta certa."
+    },
+    {
+      "id": 2,
+      "key": "echoes",
+      "title": "Ecos do Bosque",
+      "objective": "Associar o som inicial à figura correspondente.",
+      "skill": "fonemas",
+      "biome": "river",
+      "blurb": "Estoure a bolha que começa com o som ouvido."
+    },
+    {
+      "id": 3,
+      "key": "trail",
+      "title": "Trilha das Letras",
+      "objective": "Associar figuras à letra inicial.",
+      "skill": "letra_inicial",
+      "biome": "trail",
+      "blurb": "Siga a trilha e escolha o que começa com a letra."
+    },
+    {
+      "id": 4,
+      "key": "tracing",
+      "title": "Varinha das Letras",
+      "objective": "Acompanhar o traçado guiado das letras.",
+      "skill": "tracado",
+      "biome": "atelier",
+      "blurb": "Ligue as estrelas na ordem da escrita."
+    },
+    {
+      "id": 5,
+      "key": "bridges",
+      "title": "Pontes do Vale",
+      "objective": "Reconhecer letras e recolhê-las na ordem da palavra.",
+      "skill": "letras",
+      "biome": "letras",
+      "music": "bridge",
+      "blurb": "Caminhe pelas pontes e recolha as letras em ordem."
+    },
+    {
+      "id": 6,
+      "key": "forge",
+      "title": "Oficina das Sílabas",
+      "objective": "Juntar consoante e vogal para formar uma sílaba.",
+      "skill": "silabas",
+      "biome": "forge",
+      "blurb": "Una as peças e ouça a sílaba nova."
+    },
+    {
+      "id": 7,
+      "key": "rhythm",
+      "title": "Canto do Passarinho",
+      "objective": "Separar a palavra em sílabas no ritmo.",
+      "skill": "consciencia_fonologica",
+      "biome": "clearing",
+      "blurb": "Bata uma vez para cada pedacinho da palavra."
+    },
+    {
+      "id": 8,
+      "key": "train",
+      "title": "Trem das Sílabas",
+      "objective": "Ordenar sílabas para formar palavras.",
+      "skill": "ordem_silabica",
+      "biome": "station",
+      "blurb": "Organize os vagões e atravesse a ponte."
+    },
+    {
+      "id": 9,
+      "key": "market",
+      "title": "Feira das Palavras",
+      "objective": "Ler palavras, encontrar rimas e associar significados.",
+      "skill": "leitura_palavra",
+      "biome": "market",
+      "blurb": "Leia a placa da feira e encontre o que ela pede."
+    },
+    {
+      "id": 10,
+      "key": "portal",
+      "title": "Portal do Leitor",
+      "objective": "Ler frases curtas e revisar as habilidades do vale.",
+      "skill": "frase",
+      "biome": "castle",
+      "blurb": "Complete os recados e celebre a jornada."
+    }
+  ],
+  "future_worlds": [
+    {
+      "id": "floresta",
+      "title": "Floresta das Sílabas Complexas",
+      "status": "soon"
+    },
+    {
+      "id": "cidade",
+      "title": "Cidade das Frases",
+      "status": "soon"
+    }
+  ]
+}

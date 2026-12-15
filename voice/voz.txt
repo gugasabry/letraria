@@ -1,0 +1,1 @@
+letraria-v5|leo=pt-BR-AntonioNeural,+5%,+28Hz|narradora=pt-BR-FranciscaNeural,+0%,+0Hz|papaletras=pt-BR-AntonioNeural,-8%,-18Hz
