@@ -242,6 +242,6 @@ Há um gerador `review_plan` para puxar habilidades fracas — reservado para mu
 4. **Fala.** Nome aberto de letras; sílabas ditas como pedaço; frases naturais.
 5. **Apoio.** Os mesmos 5 degraus. Menos cartas, seta, demonstração.
 6. **Mapa.** Uma trilha, fases numeradas, desbloqueio em sequência, 3 estrelas por fase.
-7. **Introdução.** Ver `INTRODUCAO.md` (diálogo após Nova aventura) e `ABERTURA.md` (primeira tela ao ligar o jogo).
+7. **Introdução.** A abertura está em `scenes/boot_scene.py`. A conversa depois de Nova aventura está em `content/story.json` e `scenes/story_scene.py`.
 
 O gerador já está separado da cena: um mundo novo pode apontar outro JSON de palavras e reutilizar `VowelPhase`, `BubblePhase`, etc., ou clonar a cena com outro `biome` e outra música.
