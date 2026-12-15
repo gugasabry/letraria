@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/imagens/abertura.png" alt="Abertura do Letraria, com o Léo e a frase As aventuras de Léo pelos mundos" width="860">
+  <img src="docs/imagens/menu.png" alt="Menu do Letraria, com Jogar, Progresso, Configurações, Sobre e Sair" width="860">
 </p>
 
 <h1 align="center">Letraria</h1>
@@ -16,10 +16,6 @@
 O **Letraria** foi criado no Instituto Federal da Paraíba para apoiar o letramento de pessoas com Transtorno do Espectro Autista (TEA), deficiência intelectual e outras necessidades educacionais específicas. O Léo atravessa cinco mundos, das vogais às frases. A atividade, a dificuldade e a ajuda se ajustam ao desempenho de cada pessoa. Nada disso depende da idade nem de um diagnóstico.
 
 O jogo reconhece letras, trabalha a consciência fonológica, liga o som à letra, forma palavras e propõe leituras do dia a dia. A tela é clara, a voz acompanha o que se vê, o retorno é imediato e dá para jogar com teclado, mouse ou controle. Tudo funciona sem internet. A rede só entra na hora de procurar uma versão nova.
-
-<p align="center">
-  <img src="docs/imagens/menu.png" alt="Menu do Letraria, com Jogar, Progresso, Configurações, Sobre e Sair" width="860">
-</p>
 
 ## A história
 
