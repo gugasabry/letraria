@@ -1,6 +1,6 @@
 [project]
 name = "letraria"
-version = "1.0.0"
+version = "1.0.1"
 description = "Letraria — Vale das Descobertas, jogo educacional de letramento para TV Box."
 requires-python = ">=3.11"
 dependencies = ["pygame-ce>=2.5.2", "numpy>=1.26"]
