@@ -1,52 +1,70 @@
-# Letraria — Vale das Descobertas
+# Letraria
 
-Jogo educacional 2D, nativo e offline, para apoio ao letramento. O nome, o subtítulo e a série ficam em `config.py` (`GAME_TITLE`, `GAME_SUBTITLE`, `GAME_SERIES`).
+Jogo educacional de letramento, em português do Brasil, para computador e TV Box. O Léo atravessa cinco mundos, das vogais às frases. Funciona offline: a internet só é usada para consultar e baixar uma versão nova.
 
-A versão 1.0 traz o mundo **Vale das Descobertas**, com dez fases, mapa, progresso, adaptação de apoio, teclado, mouse e joystick USB. A arte e a música são geradas no próprio programa, para caber numa TV Box com pouco armazenamento.
+O nome, o subtítulo e a série ficam em `config.py`. O número da versão fica no arquivo `VERSION`, na raiz.
 
-## Começar no computador de desenvolvimento
+## Começar
 
-Requisitos: Python 3.11 ou superior, `pygame-ce` e `numpy`.
+No Windows, com Python 3.12 instalado:
 
-```bash
-py -3.12 -m pip install -r requirements.txt
-py -3.12 main.py
+```powershell
+.\run.bat
 ```
 
-No Windows também existe `run.bat`. No Linux, `./run.sh`.
+Na primeira vez o `run.bat` cria o ambiente e instala `pygame-ce`, `numpy` e `edge-tts`. Nas seguintes, o jogo abre direto.
 
-Comandos úteis:
+No Linux:
 
 ```bash
-py -3.12 main.py --check
-py -3.12 -m unittest discover -s tests -v
-py -3.12 main.py --diagnose
-py -3.12 tools/export_content.py
+./run.sh
+```
+
+Comandos úteis, a partir da pasta do jogo:
+
+```powershell
+.\.venv\Scripts\python.exe main.py --check
+.\.venv\Scripts\python.exe -m unittest discover -s tests
+.\.venv\Scripts\python.exe main.py --diagnose
 ```
 
 `LETRARIA_SEED=42` repete a mesma sequência de desafios. `LETRARIA_DATA_DIR` escolhe a pasta dos saves, útil em testes.
 
 ## O que o jogador encontra
 
-- Continuar, nova aventura, mapa, progresso, ajustes e saída.
-- Nova aventura começa direto, com o perfil Jogador, sem pedir apelido.
-- Mapa com dez fases. A próxima abre quando a anterior é concluída. As anteriores podem ser repetidas.
-- Cada fase tem uma música própria. A narração fica em português do Brasil.
-- F9 abre o painel da pesquisa. F10 alterna o conforto sensorial. F11 alterna a tela cheia.
+Cinco mundos, dez fases em cada um. A próxima fase abre quando a anterior é concluída. As anteriores podem ser repetidas.
 
-O progresso fica em SQLite, em `%LOCALAPPDATA%\letraria` no Windows e em `~/.local/share/letraria` no Linux. Não há conta, e-mail nem diagnóstico clínico.
+| Mundo | Nome | O que se pratica |
+| --- | --- | --- |
+| 1 | Floresta das Vogais | Vogais |
+| 2 | Mar das Consoantes | Consoantes |
+| 3 | Montanhas das Sílabas | Sílabas |
+| 4 | Deserto das Palavras | Palavras |
+| 5 | Galáxia das Frases | Frases |
 
-## Fases do Vale
+O menu tem continuar, nova aventura, mapa, progresso, ajustes e saída. Nova aventura começa com o perfil Jogador, sem pedir apelido. A narração está em português do Brasil. O progresso fica em SQLite, fora da pasta do jogo: `%LOCALAPPDATA%\letraria` no Windows e `~/.local/share/letraria` no Linux. Não há conta, e-mail nem diagnóstico clínico.
 
-1. Portal das Vogais — levar a vogal até a cesta.
-2. Ecos do Bosque — estourar a bolha com o mesmo som inicial.
-3. Trilha das Letras — escolher a figura pela letra inicial.
-4. Varinha das Letras — ligar os pontos do traçado.
-5. Pontes do Vale — plataforma com pulo assistido e letras em ordem.
-6. Oficina das Sílabas — juntar consoante e vogal.
-7. Canto do Passarinho — uma batida para cada sílaba.
-8. Trem das Sílabas — ordenar os vagões e atravessar.
-9. Feira das Palavras — ler a placa, associar a figura e encontrar uma rima.
-10. Portal do Leitor — frases e revisão conforme o desempenho.
+Dentro de uma fase, no teclado: setas para mover, Enter para confirmar, Z para correr, X para o Léo cumprimentar, C para ouvir o objetivo, V para a dica. F10 alterna o conforto sensorial e F11 a tela cheia. Controle USB usa o mesmo mapa de um joystick PlayStation.
 
-A instalação na TV Box (SSH/SCP para `unboxing@192.168.0.110`) está em `docs/INSTALL_ARMBIAN.md`. A arquitetura está em `docs/ARCHITECTURE.md`.
+## Publicar uma versão
+
+O envio para o GitHub e o aumento do `VERSION` ficam no `publicar.bat`. O passo a passo, inclusive o login pelo navegador, está em `GITHUB.md`.
+
+```powershell
+.\publicar.bat --correcao "o que foi corrigido"
+.\publicar.bat --conteudo "o que entrou de novo"
+.\publicar.bat --grande "a mudança grande"
+```
+
+Rodar `publicar.bat` sem um desses modos não publica e não muda o número.
+
+## TV Box
+
+A instalação no Armbian está em `docs/INSTALL_ARMBIAN.md`. Com internet, o jogo lê o `VERSION` do GitHub. Se o número de lá for maior, o Léo pergunta se a criança quer atualizar. Só então o aparelho baixa o repositório e troca os arquivos do jogo. O progresso da criança não entra nesse pacote.
+
+## Onde ler mais
+
+- `GITHUB.md` — publicação e atualização automática
+- `FASES.md` — o que cada tipo de fase ensina
+- `docs/ARCHITECTURE.md` — arquitetura
+- `docs/CONTROLS.md` — controles
