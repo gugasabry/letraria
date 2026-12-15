@@ -29,30 +29,19 @@ As letras sumiram dos mundos e foram parar na nave do Papaletras. O Léo sai par
   <img src="docs/imagens/historia.png" alt="Narradora apresentando os cinco mundos cheios de letras" width="860">
 </p>
 
+
+<div align="center">
+
 | Mundo | Nome | O que se pratica |
-| --- | --- | --- |
+| :---: | :---: | :---: |
 | 1 | Floresta das Vogais | Vogais |
 | 2 | Mar das Consoantes | Consoantes |
 | 3 | Montanhas das Sílabas | Sílabas |
 | 4 | Deserto das Palavras | Palavras |
 | 5 | Galáxia das Frases | Frases |
 
-<p align="center">
-  <img src="docs/imagens/mapa.png" alt="Mapa da Floresta das Vogais, com as dez fases" width="860">
-</p>
+</div>
 
-<p align="center">
-  <img src="docs/imagens/fase.png" alt="Fase Cestas da Clareira, levando a vogal até a cesta" width="430">
-  <img src="docs/imagens/mar.png" alt="Fase Conchas das Consoantes, no fundo do mar" width="430">
-</p>
-
-## Como jogar
-
-No menu há continuar, nova aventura, mapa, progresso, ajustes e saída. Uma aventura nova começa com o perfil Jogador, sem pedir apelido.
-
-Dentro da fase, no teclado: setas para mover, Enter para confirmar, Z para correr, X para o Léo cumprimentar, C para ouvir o objetivo e V para a dica. F10 alterna o conforto sensorial e F11 a tela cheia. Um controle USB usa o mesmo mapa de um joystick PlayStation.
-
-A narração está em português do Brasil. O progresso fica neste computador, em SQLite, fora da pasta do jogo: `%LOCALAPPDATA%\letraria` no Windows e `~/.local/share/letraria` no Linux. Não há conta, e-mail nem diagnóstico clínico.
 
 ## O projeto
 
@@ -72,33 +61,3 @@ A plataforma combina tecnologia assistiva, estratégias pedagógicas e adaptaç�
 
 Instituto Federal da Paraíba (IFPB) e Receita Federal do Brasil (RFB), pelo Projeto Unboxing. Instagram: [@unboxingifpb](https://www.instagram.com/unboxingifpb/).
 
-## Começar no computador
-
-É preciso o Python 3.12. No Windows:
-
-```powershell
-.\run.bat
-```
-
-Na primeira vez o comando cria o ambiente e instala as bibliotecas. Nas seguintes, o jogo abre direto. No Linux, use `./run.sh`.
-
-```powershell
-.\.venv\Scripts\python.exe main.py --check
-.\.venv\Scripts\python.exe -m unittest discover -s tests
-```
-
-`LETRARIA_SEED=42` repete a mesma sequência de desafios. `LETRARIA_DATA_DIR` escolhe a pasta dos saves.
-
-## Versão e TV Box
-
-O número desta versão está no arquivo `VERSION`, na raiz. Para publicar uma correção, um conteúdo novo ou uma mudança grande, use o `publicar.bat`. O passo a passo está em [GITHUB.md](GITHUB.md).
-
-Na TV Box, a instalação está em [docs/INSTALL_ARMBIAN.md](docs/INSTALL_ARMBIAN.md). Com internet, o jogo compara o `VERSION` local com o do GitHub. Se o de lá for maior, o Léo pergunta se a criança quer atualizar. O progresso dela não entra nesse pacote.
-
-## Onde ler mais
-
-- [GITHUB.md](GITHUB.md) — publicar e atualizar
-- [FASES.md](FASES.md) — o que cada tipo de fase ensina
-- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — arquitetura
-- [docs/CONTROLS.md](docs/CONTROLS.md) — controles
-- [desenvolvedores.md](desenvolvedores.md) — o texto da tela Sobre
